@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elonga</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <header class="header">
+
+    <div class="topbar">
+        <p>Livraison offerte à partir de 50€</p>
+    </div>
+
+    <div class="navbar">
+        <div class="container flex">
+
+            <div class="logo">ELONGA</div>
+
+            <nav class="menu">
+                <div class="dropdown">
+                   <a href="#">FEMME</a>
+                   <div class="submenu">
+                       <a href="#">Toute la collection</a>
+                       <a href="#">Robes</a>
+                       <a href="#">Hauts</a>
+                       <a href="#">Pantalons</a>
+                   </div>
+                </div>
+
+
+                <div class="dropdown">
+                    <a href="#">HOMME</a>
+                    <div class="submenu">
+                        <a href="#">Toute la collection</a>
+                        <a href="#">Chemises</a>
+                        <a href="#">T-shirts</a>
+                        <a href="#">Pantalons</a>
+                    </div>
+                </div>
+
+                
+                <a href="#">LOOKBOOKS</a>
+                
+
+                <div class="dropdown">
+                    <a href="#">LA MARQUE</a>
+                    <div class="submenu"> 
+                        <a href="#">NOTRE HISTOIRE</a>
+                        <a href="#">LE CONCEPT</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="cart">
+                <i class="ri-shopping-cart-line"></i>
+                <span id="cart-count">0</span>
+            </div>
+
+        </div>
+    </div>
+
+
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Nouvelle collection</h1>
+        <p>Style simple, moderne et efficace.</p>
+        <button>Découvrir</button>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+        <h2>Collection</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>T-shirt</h3>
+                <p>29€</p>
+                <button onclick="addToCart()">Ajouter</button>
+            </div>
+
+            <div class="card">
+                <h3>Sneakers</h3>
+                <p>79€</p>
+                <button onclick="addToCart()">Ajouter</button>
+            </div>
+
+            <div class="card">
+                <h3>Casquette</h3>
+                <p>19€</p>
+                <button onclick="addToCart()">Ajouter</button>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Elonga</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
